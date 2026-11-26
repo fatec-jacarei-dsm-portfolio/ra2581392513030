@@ -2,6 +2,47 @@
    PORTFÓLIO - Pedro Enrique de Jesus Freitas
    ============================================================ */
 
+/* ===== Fonte Poppins (arquivos locais em fonts/) ===== */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('fonts/poppins-300.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/poppins-400.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('fonts/poppins-500.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('fonts/poppins-600.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('fonts/poppins-700.woff2') format('woff2');
+}
+
 :root {
   --azul-escuro: #16223d;
   --azul-medio: #24406b;
@@ -239,11 +280,39 @@ h2 {
 }
 
 /* ====================== CARDS DE PROJETO ====================== */
+/* Grade de 6 trilhas: cada card ocupa 2 (3 cards por linha).
+   Se o último card ficar sozinho na linha, ele é centralizado. */
 .projetos-container {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+  grid-template-columns: repeat(6, 1fr);
   gap: 26px;
-  align-items: start;
+  align-items: stretch;
+}
+
+.projetos-container .projeto {
+  grid-column: span 2;
+}
+
+.projetos-container .projeto:last-child:nth-child(3n + 1) {
+  grid-column: 3 / span 2;
+}
+
+/* Telas médias: 2 cards por linha */
+@media (max-width: 1000px) {
+  .projetos-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .projetos-container .projeto,
+  .projetos-container .projeto:last-child:nth-child(3n + 1) {
+    grid-column: auto;
+  }
+
+  .projetos-container .projeto:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 13px);
+  }
 }
 
 .projeto {
@@ -466,6 +535,10 @@ a {
 
   .projetos-container {
     grid-template-columns: 1fr;
+  }
+
+  .projetos-container .projeto:last-child:nth-child(odd) {
+    width: 100%;
   }
 
   section {
