@@ -14,6 +14,7 @@
 
 🎤 [Pitch de Apresentação 2 (vídeo)](https://centropaulasouza-my.sharepoint.com/:v:/r/personal/pedro_freitas7_aluno_cps_sp_gov_br/Documents/Microsoft%20Teams%20Chat%20Files/Portfoliovideo.mp4?d=w18d9c7e28e76469bbb9f7bb964b0decd&csf=1&web=1&e=m9yzhz)
 
+🎤 [Pitch de Apresentação 2 (vídeo)](https://youtu.be/yKWinuJjMtc)
 ---
 
 ## 📂 Conteúdo do portfólio
